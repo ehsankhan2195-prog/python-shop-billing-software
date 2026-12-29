@@ -1,0 +1,11 @@
+{
+  "shop": "Corner Shop Demo",
+  "timestamp": "2026-12-29T14:25:00",
+  "items": [
+    { "name": "USB Cable", "qty": 2, "price": 5.0 },
+    { "name": "Screen Guard", "qty": 1, "price": 8.0 }
+  ],
+  "subtotal": 18.0,
+  "tax": 0.9,
+  "total": 18.9
+}
